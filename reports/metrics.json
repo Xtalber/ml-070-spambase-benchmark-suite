@@ -1,0 +1,28 @@
+{
+  "eda": {
+    "n_rows": 4601,
+    "n_cols": 58,
+    "missing": 0
+  },
+  "evaluation": {
+    "best_model": "ExtraTrees",
+    "models": {
+      "LogisticRegression": {
+        "accuracy": 0.9294,
+        "f1": 0.9293
+      },
+      "RandomForest": {
+        "accuracy": 0.9425,
+        "f1": 0.9422
+      },
+      "ExtraTrees": {
+        "accuracy": 0.9501,
+        "f1": 0.95
+      },
+      "HistGradientBoosting": {
+        "accuracy": 0.9457,
+        "f1": 0.9457
+      }
+    }
+  }
+}
